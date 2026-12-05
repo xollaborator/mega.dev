@@ -2,7 +2,10 @@ node_modules/
 .svelte-kit/
 build/
 site/.svelte-kit/
-s01e02/
+# course lesson dirs (s01e02, s02e01, …)
+s[0-9][0-9]e[0-9][0-9]*/
+frog-vps.md
+screens/
 b64.txt
 draft.txt
 payload.json
